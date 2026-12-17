@@ -16,4 +16,4 @@ jobs:
       - name: Print greeting
         run: echo "$GREETING, $GITHUB_ACTOR!"
       - name: Print repository name
-        run: echo "Repository: $GITHUB_REPOSITORY"
+        run: echo "Repository - $GITHUB_REPOSITORY"
