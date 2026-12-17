@@ -1,0 +1,19 @@
+name: My First GitHub Actions Workflow
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+env:
+  GREETING: "Hello from GitHub Actions"
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print greeting
+        run: echo "$GREETING, $GITHUB_ACTOR!"
+      - name: Print repository name
+        run: echo "Repository: $GITHUB_REPOSITORY"
